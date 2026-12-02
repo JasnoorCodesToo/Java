@@ -1,0 +1,9 @@
+class Main {
+    public static void main(String[] args) {
+        String[] gaadi= {"rover","BMW","rolls royce"};
+        for (int i=0; i<gaadi.length; i++){
+            System.out.println(gaadi[i]);
+        }
+
+    }
+}
